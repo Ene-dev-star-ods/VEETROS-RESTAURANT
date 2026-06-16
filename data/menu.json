@@ -1,0 +1,230 @@
+{
+  "specials": [
+    {
+      "id": "sp1",
+      "name": "Full Chicken Meal",
+      "description": "Whole flame-grilled chicken, 4 sides of your choice, 2 rolls, and 2 dipping sauces",
+      "price": "P185",
+      "badge": "Best Seller",
+      "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c2?w=600&q=80"
+    },
+    {
+      "id": "sp2",
+      "name": "Family Combo",
+      "description": "2 half chickens, 6 wings, 4 sides, 4 rolls, 2L Pepsi — feeds the whole crew",
+      "price": "P295",
+      "badge": "Family Deal",
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80"
+    },
+    {
+      "id": "sp3",
+      "name": "Weekend Special",
+      "description": "Quarter chicken, chips, coleslaw, roll & 500ml Pepsi — every Friday to Sunday",
+      "price": "P95",
+      "badge": "Weekend Only",
+      "image": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=600&q=80"
+    },
+    {
+      "id": "sp4",
+      "name": "Signature Platter",
+      "description": "Half chicken, 3 wings, boerewors, chips, rice, coleslaw, rolls & 2 sauces",
+      "price": "P225",
+      "badge": "Signature",
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80"
+    }
+  ],
+  "categories": [
+    {
+      "id": "full-chicken",
+      "label": "Full Chicken",
+      "items": [
+        {
+          "id": "fc1",
+          "name": "Full Flame-Grilled Chicken",
+          "description": "Our signature whole chicken, slow-marinated and flame-grilled to perfection",
+          "price": "P145",
+          "badge": "Popular",
+          "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c2?w=400&q=80"
+        },
+        {
+          "id": "fc2",
+          "name": "Full Chicken + 2 Sides",
+          "description": "Whole chicken with any 2 sides — chips, rice, coleslaw or pap",
+          "price": "P175",
+          "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=400&q=80"
+        }
+      ]
+    },
+    {
+      "id": "half-chicken",
+      "label": "Half Chicken",
+      "items": [
+        {
+          "id": "hc1",
+          "name": "Half Chicken",
+          "description": "Half of our signature flame-grilled chicken, perfectly seasoned",
+          "price": "P79",
+          "badge": "Popular",
+          "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c2?w=400&q=80"
+        },
+        {
+          "id": "hc2",
+          "name": "Half Chicken Meal",
+          "description": "Half chicken with chips, coleslaw and a roll",
+          "price": "P99",
+          "badge": "Best Seller",
+          "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=400&q=80"
+        }
+      ]
+    },
+    {
+      "id": "quarter-chicken",
+      "label": "Quarter Chicken",
+      "items": [
+        {
+          "id": "qc1",
+          "name": "Quarter Chicken",
+          "description": "Leg quarter or breast quarter, your choice",
+          "price": "P45",
+          "image": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=400&q=80"
+        },
+        {
+          "id": "qc2",
+          "name": "Quarter Chicken Meal",
+          "description": "Quarter chicken, chips and a cold drink",
+          "price": "P65",
+          "badge": "Popular",
+          "image": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=400&q=80"
+        }
+      ]
+    },
+    {
+      "id": "wings",
+      "label": "Wings",
+      "items": [
+        {
+          "id": "w1",
+          "name": "6 Wings",
+          "description": "Flame-grilled wings tossed in your choice of sauce",
+          "price": "P55",
+          "badge": "Popular",
+          "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400&q=80"
+        },
+        {
+          "id": "w2",
+          "name": "12 Wings",
+          "description": "A dozen wings — perfect for sharing (or not)",
+          "price": "P99",
+          "badge": "Best Seller",
+          "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400&q=80"
+        },
+        {
+          "id": "w3",
+          "name": "24 Wings Party Pack",
+          "description": "24 wings with 4 dipping sauces and 2 rolls",
+          "price": "P185",
+          "badge": "Party Pack",
+          "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400&q=80"
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "label": "Burgers",
+      "items": [
+        {
+          "id": "b1",
+          "name": "Veetro's Classic Burger",
+          "description": "Flame-grilled beef patty, lettuce, tomato, pickles, house sauce",
+          "price": "P65",
+          "badge": "Popular",
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80"
+        },
+        {
+          "id": "b2",
+          "name": "Chicken Burger",
+          "description": "Crispy or grilled chicken fillet, coleslaw, mayo",
+          "price": "P65",
+          "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&q=80"
+        },
+        {
+          "id": "b3",
+          "name": "Double Stack",
+          "description": "Two flame-grilled patties, double cheese, all the works",
+          "price": "P89",
+          "badge": "New",
+          "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&q=80"
+        }
+      ]
+    },
+    {
+      "id": "combo-meals",
+      "label": "Combo Meals",
+      "items": [
+        {
+          "id": "cm1",
+          "name": "Burger Combo",
+          "description": "Any burger + chips + 500ml Pepsi",
+          "price": "P89",
+          "badge": "Popular",
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80"
+        },
+        {
+          "id": "cm2",
+          "name": "Wings Combo",
+          "description": "6 wings + chips + 500ml Pepsi",
+          "price": "P79",
+          "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400&q=80"
+        }
+      ]
+    },
+    {
+      "id": "wraps",
+      "label": "Wraps",
+      "items": [
+        {
+          "id": "wr1",
+          "name": "Grilled Chicken Wrap",
+          "description": "Flame-grilled chicken strips, lettuce, tomato, cheese, garlic sauce",
+          "price": "P55",
+          "badge": "Popular",
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80"
+        },
+        {
+          "id": "wr2",
+          "name": "Beef Wrap",
+          "description": "Spiced ground beef, salsa, cheese, sour cream",
+          "price": "P55",
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80"
+        }
+      ]
+    },
+    {
+      "id": "refreshments",
+      "label": "Refreshments",
+      "items": [
+        {
+          "id": "r1",
+          "name": "Pepsi 500ml",
+          "description": "Ice cold Pepsi",
+          "price": "P18",
+          "image": "https://images.unsplash.com/photo-1581098365948-6a5a912b7a49?w=400&q=80"
+        },
+        {
+          "id": "r2",
+          "name": "Pepsi 2L",
+          "description": "Family-size Pepsi",
+          "price": "P35",
+          "image": "https://images.unsplash.com/photo-1581098365948-6a5a912b7a49?w=400&q=80"
+        },
+        {
+          "id": "r3",
+          "name": "Juice Blend",
+          "description": "Fresh blended juice of the day",
+          "price": "P25",
+          "image": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&q=80"
+        }
+      ]
+    }
+  ]
+}
